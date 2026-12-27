@@ -2,13 +2,15 @@
 
 # SnopShot · Engineer
 
-**Electrician, mechanic and programmer.** I build tools for the moment a measurement stops making sense. Here are three you can try in the browser.
+**Electrician, mechanic and programmer.** I build tools for the moment a measurement stops making sense. Start with your own current trace, CAD part or Python script.
 
-| On the bench | Open an experiment |
+| On the bench | Try it on your own work |
 | --- | --- |
-| [![Current traces from two firmware builds](https://raw.githubusercontent.com/snopshot26/coulombtrail/main/assets/current.gif)](https://snopshot26.github.io/coulombtrail/) | **[CoulombTrail](https://snopshot26.github.io/coulombtrail/) · Electronics**<br>Why did the average rise when the tallest spikes stayed the same? A new pulse every 500 ms explains the extra **2 µA** in the sample. Compare your own CSV files locally.<br>[Go and WebAssembly source](https://github.com/snopshot26/coulombtrail) |
-| [![Original bracket and a cutout with the same rib and bore](https://raw.githubusercontent.com/snopshot26/ribcut/main/assets/coupon.gif)](https://snopshot26.github.io/ribcut/) | **[RibCut](https://snopshot26.github.io/ribcut/) · Mechanics**<br>Check an insert fit before printing the whole bracket. Rotate the original and three cutouts, download the STEP or STL, then use the macro on your part.<br>[FreeCAD macro and geometry tests](https://github.com/snopshot26/ribcut) |
-| [![Recorded probe delay with a task burst and with four workers](https://raw.githubusercontent.com/snopshot26/wakeframe/main/assets/queue.gif)](https://snopshot26.github.io/wakeframe/) | **[Wakeframe](https://snopshot26.github.io/wakeframe/) · Programming**<br>How can 3 ms jobs delay a timer by **328 ms**? Pick a spike in the recorded Python run and see which line queued the work. Compare it with four workers.<br>[CPython recorder and overhead measurements](https://github.com/snopshot26/wakeframe) |
+| [![Current traces from two firmware builds](https://raw.githubusercontent.com/snopshot26/coulombtrail/main/assets/current.gif)](https://snopshot26.github.io/coulombtrail/) | **[CoulombTrail](https://snopshot26.github.io/coulombtrail/) · Electronics**<br>Open two current traces directly in your browser. I checked the result against an independent Python calculation on [7.96 million Nordic PPK2 samples](https://github.com/snopshot26/coulombtrail/blob/main/FIELD-CHECK.md).<br>[Go and WebAssembly source](https://github.com/snopshot26/coulombtrail) |
+| [![Original bracket and a cutout with the same rib and bore](https://raw.githubusercontent.com/snopshot26/ribcut/main/assets/coupon.gif)](https://snopshot26.github.io/ribcut/) | **[RibCut](https://snopshot26.github.io/ribcut/) · Mechanics**<br>Preview the bracket and download trial STEP or STL files. To cut your own model, [install the FreeCAD macro](https://github.com/snopshot26/ribcut/blob/main/USAGE.md#freecad-desktop). The samples still need a physical fit test.<br>[FreeCAD macro and geometry tests](https://github.com/snopshot26/ribcut) |
+| [![Recorded probe delay with a task burst and with four workers](https://raw.githubusercontent.com/snopshot26/wakeframe/main/assets/queue.gif)](https://snopshot26.github.io/wakeframe/) | **[Wakeframe](https://snopshot26.github.io/wakeframe/) · Programming**<br>Inspect a recording or import your own JSON. [Run the profiler locally](https://github.com/snopshot26/wakeframe#find-a-blocking-call-inside-a-task) to see which line scheduled a task and which lines were running during a delay.<br>[CPython recorder and overhead measurements](https://github.com/snopshot26/wakeframe) |
+
+**Tried one on your own data?** Tell me what you expected, what happened and which step took the most effort. Leave private data out of public issues. [CoulombTrail](https://github.com/snopshot26/coulombtrail/issues/new) · [RibCut](https://github.com/snopshot26/ribcut/issues/new) · [Wakeframe](https://github.com/snopshot26/wakeframe/issues/new)
 
 <details>
 <summary><strong>How I’d track down two missing millimetres of travel</strong></summary>
