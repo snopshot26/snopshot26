@@ -1,4 +1,4 @@
-![SnopShot · Backend systems, applied ML and autonomous agents](docs/cover.svg)
+# SnopShot
 
 I build software that makes decisions from imperfect data. Two questions I like working on are **how far off a position estimate can be** and **when an agent should pay for a more capable tool**.
 
