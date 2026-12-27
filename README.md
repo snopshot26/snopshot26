@@ -1,12 +1,14 @@
-![SnopShot — Software Engineer · Python, Go, TypeScript and C#](docs/snopshot-code.gif)
+![SnopShot — Engineer · Electrician, Mechanic and Programmer](docs/snopshot-engineer.gif)
 
-**I’m SnopShot. I build software that lets you take an algorithm apart while it runs.**
+**I’m SnopShot, an engineer. I work with electrical systems, mechanical assemblies and code.**
 
-I write the solver, build the interface and put the result up against a test case that might prove me wrong. My projects range from satellite navigation and game AI to streaming tools and interactive optimization.
+Put a circuit, a mechanism or a program in front of me and I want to see exactly where the signal, motion or data goes. On GitHub I build tools that make those paths visible, from the geometry of a satellite fix to the route a game character takes across a map.
+
+**At the keyboard** · Python · Go · TypeScript · JavaScript · C#
 
 [**Run CI Time Machine**](https://snopshot26.github.io/ci-time-machine/) · [Explore the 3D simulator](https://github.com/snopshot26/GNSS-Triangulation-Engine#run-the-demo) · [Replay a tournament turn](https://github.com/snopshot26/hakaton#replay-one-turn)
 
-## What happens when you cut four minutes off a build?
+## Why does halving an eight-minute test save zero time?
 
 [![CI Time Machine shows why cutting four minutes of parallel work saves zero wall time until the build also gets faster.](https://raw.githubusercontent.com/snopshot26/ci-time-machine/main/assets/timeline.gif)](https://snopshot26.github.io/ci-time-machine/)
 
@@ -23,7 +25,7 @@ The planner considers up to **65,536 combinations** of upgrades. I check it agai
 | [GNSS Engine](https://github.com/snopshot26/GNSS-Triangulation-Engine) | [DatsJingleBang](https://github.com/snopshot26/hakaton) |
 | --- | --- |
 | [![Satellite geometry changes the position estimate](https://raw.githubusercontent.com/snopshot26/GNSS-Triangulation-Engine/main/docs/cover.gif)](https://github.com/snopshot26/GNSS-Triangulation-Engine#why-geometry-matters) | [![A bot plots an escape around two obstacles](https://raw.githubusercontent.com/snopshot26/hakaton/main/docs/cover.gif)](https://github.com/snopshot26/hakaton#replay-one-turn) |
-| **How can a receiver be 58 metres off when its measurements fit within a metre?** I brought three numerical solvers into a 3D workspace. One simulated run shows a 0.60 m residual and 58.28 m position error before convergence. | **Can a bot reach two targets and still escape?** I use breadth-first search to find a way out, then reserve moves so teammates can plan around each other. In the replay the bot needs exactly two steps. |
+| **How can a receiver be 58 metres off when its measurements fit within a metre?** I brought three numerical solvers into a 3D workspace. After 20 iterations in one simulation, the RMS residual was 0.60 m and the position was still 58.28 m off. The solver hadn’t converged. | **Can a bot reach two targets and still escape?** I use breadth-first search to find a way out, then reserve moves so teammates can plan around each other. In the replay the bot needs exactly two steps. |
 | Python · TypeScript · Three.js<br>[Inspect the experiment](https://github.com/snopshot26/GNSS-Triangulation-Engine/blob/main/backend/experiments/RESULTS.md) | Python · Pathfinding · Team coordination<br>[Read the planner](https://github.com/snopshot26/hakaton/blob/main/src/planner.py) |
 
 ## Small tools with reproducible experiments
