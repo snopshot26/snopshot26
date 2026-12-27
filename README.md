@@ -4,6 +4,9 @@ I’m **SnopShot**, a software engineer. I build backend services, interactive w
 
 ## See the code in motion
 
+**[CI Time Machine](https://github.com/snopshot26/ci-time-machine)** · Developer tools  
+Cut four minutes of tests and still wait ten minutes for CI. [Drag the timeline](https://snopshot26.github.io/ci-time-machine/) to see why, then set a deadline and [explore the solver](https://github.com/snopshot26/ci-time-machine/blob/main/src/engine.mjs).
+
 **[DatsJingleBang](https://github.com/snopshot26/hakaton)** · Game programming  
 A bot can clear two obstacles with one move. Can it get out in time? [Replay the turn](https://github.com/snopshot26/hakaton#replay-one-turn) or [read the pathfinder](https://github.com/snopshot26/hakaton/blob/main/src/planner.py).
 
