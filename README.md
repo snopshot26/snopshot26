@@ -1,27 +1,19 @@
-![SnopShot — satellite navigation, GNSS, telemetry and privacy](docs/snopshot-orbit.gif)
+![SnopShot — Software Engineer · Python, Go, TypeScript and C#](docs/snopshot-code.gif)
 
-<p align="center">
-  <a href="https://github.com/snopshot26/GNSS-Triangulation-Engine"><b>Positioning lab</b></a> &nbsp; · &nbsp;
-  <a href="https://github.com/snopshot26/GNSS-Triangulation-Engine#why-geometry-matters"><b>Solver replay</b></a> &nbsp; · &nbsp;
-  <a href="https://github.com/snopshot26/veilpipe"><b>Log privacy</b></a>
-</p>
+I’m **SnopShot**, a software engineer. I build backend services, interactive web apps and developer tools. Give me a tricky algorithm and I’ll usually end up building a way to watch it work.
 
-## A 60 cm residual. A 58 m position error.
+## See the code in motion
 
-I’m **SnopShot**. I build tools to find out when measurements are misleading.
+**[DatsJingleBang](https://github.com/snopshot26/hakaton)** · Game programming  
+A bot can clear two obstacles with one move. Can it get out in time? [Replay the turn](https://github.com/snopshot26/hakaton#replay-one-turn) or [read the pathfinder](https://github.com/snopshot26/hakaton/blob/main/src/planner.py).
 
-In my [satellite navigation simulator](https://github.com/snopshot26/GNSS-Triangulation-Engine), I know where the receiver really is. That lets me measure something a receiver in the field usually can't — the distance between its estimate and the truth.
+**[GNSS Engine](https://github.com/snopshot26/GNSS-Triangulation-Engine)** · Full-stack development  
+A Python solver meets a 3D world in the browser. [Watch two estimates diverge](https://github.com/snopshot26/GNSS-Triangulation-Engine#why-geometry-matters) or [explore the Three.js scene](https://github.com/snopshot26/GNSS-Triangulation-Engine/blob/main/frontend/components/ThreeScene.tsx).
 
-| Eight simulated satellites | Range residual RMS | Position error |
-| --- | ---: | ---: |
-| Spread across the sky | 1.60 m | **2.17 m** |
-| Clustered together | 0.60 m | **58.28 m** |
+## From the command line
 
-The second estimate fits the ranges more closely, yet lands much farther away. [Watch the first eight solver updates](https://github.com/snopshot26/GNSS-Triangulation-Engine#why-geometry-matters) to see why. These are intermediate estimates from two seeded experiments with different noise and geometry.
-
-## Other things I measure
-
-- **[Shiftwatch](https://github.com/snopshot26/shiftwatch)** — Can a third of a column disappear while its category mix stays almost unchanged?
-- **[Veilpipe](https://github.com/snopshot26/veilpipe)** — How little of a request log do I need to keep to measure latency?
-- **[Routebench](https://github.com/snopshot26/routebench)** — When does a more expensive tool earn its cost across 3,000 simulated requests?
-- **[DatsJingleBang](https://github.com/snopshot26/hakaton)** — Can a player clear two obstacles and still get out in two steps?
+| Project | What you can try |
+| --- | --- |
+| [Veilpipe](https://github.com/snopshot26/veilpipe#try-it-with-two-events) · Go | Stream JSON through a field filter. Keep response times and drop cookies. |
+| [Routebench](https://github.com/snopshot26/routebench#run-the-benchmark) · Python | Give four routing strategies the same 3,000 simulated requests and compare their costs. |
+| [Shiftwatch](https://github.com/snopshot26/shiftwatch#reproduce-a-drift-alert) · Python | Compare two CSV files and spot missing data in an offline HTML report. |
