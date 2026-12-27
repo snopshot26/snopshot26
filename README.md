@@ -1,22 +1,38 @@
 ![SnopShot — Software Engineer · Python, Go, TypeScript and C#](docs/snopshot-code.gif)
 
-I’m **SnopShot**, a software engineer. I build backend services, interactive web apps and developer tools. Give me a tricky algorithm and I’ll usually end up building a way to watch it work.
+**I’m SnopShot. I build software that lets you take an algorithm apart while it runs.**
 
-## See the code in motion
+I write the solver, build the interface and put the result up against a test case that might prove me wrong. My projects range from satellite navigation and game AI to streaming tools and interactive optimization.
 
-**[CI Time Machine](https://github.com/snopshot26/ci-time-machine)** · Developer tools  
-Cut four minutes of tests and still wait ten minutes for CI. [Drag the timeline](https://snopshot26.github.io/ci-time-machine/) to see why, then set a deadline and [explore the solver](https://github.com/snopshot26/ci-time-machine/blob/main/src/engine.mjs).
+[**Run CI Time Machine**](https://snopshot26.github.io/ci-time-machine/) · [Explore the 3D simulator](https://github.com/snopshot26/GNSS-Triangulation-Engine#run-the-demo) · [Replay a tournament turn](https://github.com/snopshot26/hakaton#replay-one-turn)
 
-**[DatsJingleBang](https://github.com/snopshot26/hakaton)** · Game programming  
-A bot can clear two obstacles with one move. Can it get out in time? [Replay the turn](https://github.com/snopshot26/hakaton#replay-one-turn) or [read the pathfinder](https://github.com/snopshot26/hakaton/blob/main/src/planner.py).
+## What happens when you cut four minutes off a build?
 
-**[GNSS Engine](https://github.com/snopshot26/GNSS-Triangulation-Engine)** · Full-stack development  
-A Python solver meets a 3D world in the browser. [Watch two estimates diverge](https://github.com/snopshot26/GNSS-Triangulation-Engine#why-geometry-matters) or [explore the Three.js scene](https://github.com/snopshot26/GNSS-Triangulation-Engine/blob/main/frontend/components/ThreeScene.tsx).
+[![CI Time Machine shows why cutting four minutes of parallel work saves zero wall time until the build also gets faster.](https://raw.githubusercontent.com/snopshot26/ci-time-machine/main/assets/timeline.gif)](https://snopshot26.github.io/ci-time-machine/)
 
-## From the command line
+**[CI Time Machine](https://github.com/snopshot26/ci-time-machine) · JavaScript · Graph algorithms**
 
-| Project | What you can try |
+Sometimes you still wait exactly ten minutes. I built a timeline that shows which jobs control the finish time. Give it a seven-minute deadline and it works backwards, identifying the upgrades you cannot skip and the cheapest combination that meets your target.
+
+The planner considers up to **65,536 combinations** of upgrades. I check it against an independent exhaustive search on small graphs. The whole app runs in a single offline HTML file.
+
+[Drag the timeline](https://snopshot26.github.io/ci-time-machine/) · [Read the solver](https://github.com/snopshot26/ci-time-machine/blob/main/src/engine.mjs) · [Check the tests](https://github.com/snopshot26/ci-time-machine/blob/main/test/solver.test.mjs)
+
+## Two more problems I like
+
+| [GNSS Engine](https://github.com/snopshot26/GNSS-Triangulation-Engine) | [DatsJingleBang](https://github.com/snopshot26/hakaton) |
 | --- | --- |
-| [Veilpipe](https://github.com/snopshot26/veilpipe#try-it-with-two-events) · Go | Stream JSON through a field filter. Keep response times and drop cookies. |
-| [Routebench](https://github.com/snopshot26/routebench#run-the-benchmark) · Python | Give four routing strategies the same 3,000 simulated requests and compare their costs. |
-| [Shiftwatch](https://github.com/snopshot26/shiftwatch#reproduce-a-drift-alert) · Python | Compare two CSV files and spot missing data in an offline HTML report. |
+| [![Satellite geometry changes the position estimate](https://raw.githubusercontent.com/snopshot26/GNSS-Triangulation-Engine/main/docs/cover.gif)](https://github.com/snopshot26/GNSS-Triangulation-Engine#why-geometry-matters) | [![A bot plots an escape around two obstacles](https://raw.githubusercontent.com/snopshot26/hakaton/main/docs/cover.gif)](https://github.com/snopshot26/hakaton#replay-one-turn) |
+| **How can a receiver be 58 metres off when its measurements fit within a metre?** I brought three numerical solvers into a 3D workspace. One simulated run shows a 0.60 m residual and 58.28 m position error before convergence. | **Can a bot reach two targets and still escape?** I use breadth-first search to find a way out, then reserve moves so teammates can plan around each other. In the replay the bot needs exactly two steps. |
+| Python · TypeScript · Three.js<br>[Inspect the experiment](https://github.com/snopshot26/GNSS-Triangulation-Engine/blob/main/backend/experiments/RESULTS.md) | Python · Pathfinding · Team coordination<br>[Read the planner](https://github.com/snopshot26/hakaton/blob/main/src/planner.py) |
+
+## Small tools with reproducible experiments
+
+**[Routebench](https://github.com/snopshot26/routebench#run-the-benchmark) · Online learning**  
+I gave four policies the same 3,000 synthetic requests and tracked every decision. On the included seed, learning separately by task type raised success from **66.43% to 89.83%** over one global ranking. [Change the assumptions](https://github.com/snopshot26/routebench/blob/main/examples/support.json) and see when the advantage disappears.
+
+**[Shiftwatch](https://github.com/snopshot26/shiftwatch#reproduce-a-drift-alert) · Data quality**  
+One column in the sample barely changes its distribution, yet a third of its values go missing. I measure missingness separately from distribution drift and turn the comparison into a standalone HTML report.
+
+**[Veilpipe](https://github.com/snopshot26/veilpipe#try-it-with-two-events) · Go · Streaming**  
+A command-line tool for keeping a stable output schema as JSON logs evolve. Pipe in events, select the fields you want and send the result straight into the next process. [See what happens to malformed input](https://github.com/snopshot26/veilpipe/blob/main/main_test.go).
