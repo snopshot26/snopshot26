@@ -1,14 +1,41 @@
 ![SnopShot — Engineer · Electrician, Mechanic and Programmer](docs/snopshot-engineer.gif)
 
-**I’m SnopShot, an engineer. I work with electrical systems, mechanical assemblies and code.**
+# SnopShot · Engineer
 
-Put a circuit, a mechanism or a program in front of me and I want to see exactly where the signal, motion or data goes. On GitHub I build tools that make those paths visible, from the geometry of a satellite fix to the route a game character takes across a map.
+**Electrician, mechanic and programmer.** My favourite faults are the ones where every part looks right on its own. A motor turns, the encoder counts, the controller reports success. So why is the carriage two millimetres short?
 
-**At the keyboard** · Python · Go · TypeScript · JavaScript · C#
+I follow the same move through three places.
 
-[**Try SheetShift**](https://snopshot26.github.io/sheetshift/) · [**Run CI Time Machine**](https://snopshot26.github.io/ci-time-machine/) · [Explore GNSS in 3D](https://github.com/snopshot26/GNSS-Triangulation-Engine#run-the-demo) · [Replay a tournament turn](https://github.com/snopshot26/hakaton#replay-one-turn)
+- **At the terminals** I check the supply under load and follow the encoder pulses all the way to the controller. A steady reading at idle tells me little about the instant the motor starts.
+- **At the carriage** I approach the same mark from opposite directions. If the shaft turns before the carriage moves, I look for play in the drive.
+- **In the code** I compare the commanded distance, the recorded counts and the measured travel. An error that grows with distance sends me back to the conversion from pulses to millimetres.
 
-## Two experiments you can run in your browser
+That’s how I like to build software, too. Give the problem a repeatable starting point, change one thing and show exactly what moved.
+
+[**Fit 120 parts**](https://snopshot26.github.io/sheetshift/) · [**Replay a database race**](https://snopshot26.github.io/commitgap/) · [**Catch a wrong edit**](https://snopshot26.github.io/rowproof/) · [**Replan a build**](https://snopshot26.github.io/ci-time-machine/)
+
+## Two bugs you can trace in a browser
+
+<table>
+<tr>
+<th width="50%"><a href="https://snopshot26.github.io/commitgap/">CommitGap</a></th>
+<th width="50%"><a href="https://snopshot26.github.io/rowproof/">RowProof</a></th>
+</tr>
+<tr>
+<td><a href="https://snopshot26.github.io/commitgap/"><img src="https://raw.githubusercontent.com/snopshot26/commitgap/main/assets/commitgap.gif" width="100%" alt="Row 42 becomes visible first and the reader skips row 41"></a></td>
+<td><a href="https://snopshot26.github.io/rowproof/"><img src="https://raw.githubusercontent.com/snopshot26/rowproof/main/assets/rowproof.gif" width="100%" alt="Filtering moves B006 to the top and saving it changes A001"></a></td>
+</tr>
+<tr>
+<td valign="top"><strong>Where did record 41 go?</strong><br><br>The transaction that inserted 42 committed first. I tested three PostgreSQL readers with and without a restart. In <strong>3 of the 6 runs</strong> where 41 committed, the reader missed it after two polls. Switch from Memory to Ledger in the replay to see what survives a restart.</td>
+<td valign="top"><strong>Why did editing B006 change A001?</strong><br><br>The table saved by screen position. I used Playwright to reload the page and check every row. Saving by position changed the wrong row in <strong>3 of 4 cases</strong>. Saving by ID passed all four. Try removing actions until only the filter remains.</td>
+</tr>
+<tr>
+<td><a href="https://snopshot26.github.io/commitgap/"><strong>Replay the race ↗</strong></a> · <a href="https://github.com/snopshot26/commitgap">Run the lab</a></td>
+<td><a href="https://snopshot26.github.io/rowproof/"><strong>Try the table ↗</strong></a> · <a href="https://github.com/snopshot26/rowproof">Run the tests</a></td>
+</tr>
+</table>
+
+## Planning cuts and build times
 
 <table>
 <tr>
