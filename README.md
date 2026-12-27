@@ -2,17 +2,24 @@
 
 # SnopShot · Engineer
 
-**Electrician, mechanic and programmer.** My favourite faults are the ones where every part looks right on its own. A motor turns, the encoder counts, the controller reports success. So why is the carriage two millimetres short?
+**Electrician, mechanic and programmer.** I build tools for the moment a measurement stops making sense. Here are three you can try in the browser.
 
-I follow the same move through three places.
+| On the bench | Open an experiment |
+| --- | --- |
+| [![Current traces from two firmware builds](https://raw.githubusercontent.com/snopshot26/coulombtrail/main/assets/current.gif)](https://snopshot26.github.io/coulombtrail/) | **[CoulombTrail](https://snopshot26.github.io/coulombtrail/) · Electronics**<br>Why did the average rise when the tallest spikes stayed the same? A new pulse every 500 ms explains the extra **2 µA** in the sample. Compare your own CSV files locally.<br>[Go and WebAssembly source](https://github.com/snopshot26/coulombtrail) |
+| [![Original bracket and a cutout with the same rib and bore](https://raw.githubusercontent.com/snopshot26/ribcut/main/assets/coupon.gif)](https://snopshot26.github.io/ribcut/) | **[RibCut](https://snopshot26.github.io/ribcut/) · Mechanics**<br>Check an insert fit before printing the whole bracket. Rotate the original and three cutouts, download the STEP or STL, then use the macro on your part.<br>[FreeCAD macro and geometry tests](https://github.com/snopshot26/ribcut) |
+| [![Recorded probe delay with a task burst and with four workers](https://raw.githubusercontent.com/snopshot26/wakeframe/main/assets/queue.gif)](https://snopshot26.github.io/wakeframe/) | **[Wakeframe](https://snopshot26.github.io/wakeframe/) · Programming**<br>How can 3 ms jobs delay a timer by **328 ms**? Pick a spike in the recorded Python run and see which line queued the work. Compare it with four workers.<br>[CPython recorder and overhead measurements](https://github.com/snopshot26/wakeframe) |
+
+<details>
+<summary><strong>How I’d track down two missing millimetres of travel</strong></summary>
+
+A motor turns, the encoder counts, the controller reports success. So why is the carriage two millimetres short?
 
 - **At the terminals** I check the supply under load and follow the encoder pulses all the way to the controller. A steady reading at idle tells me little about the instant the motor starts.
 - **At the carriage** I approach the same mark from opposite directions. If the shaft turns before the carriage moves, I look for play in the drive.
 - **In the code** I compare the commanded distance, the recorded counts and the measured travel. An error that grows with distance sends me back to the conversion from pulses to millimetres.
 
-That’s how I like to build software, too. Give the problem a repeatable starting point, change one thing and show exactly what moved.
-
-[**Fit 120 parts**](https://snopshot26.github.io/sheetshift/) · [**Replay a database race**](https://snopshot26.github.io/commitgap/) · [**Catch a wrong edit**](https://snopshot26.github.io/rowproof/) · [**Replan a build**](https://snopshot26.github.io/ci-time-machine/)
+</details>
 
 ## Two bugs you can trace in a browser
 
