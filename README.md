@@ -1,16 +1,21 @@
-## Hi there 👋
+![SnopShot · Backend systems, applied ML and autonomous agents](docs/cover.svg)
 
-<!--
-**snopshot26/snopshot26** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build software that makes decisions from imperfect data. Two questions I like working on are **how far off a position estimate can be** and **when an agent should pay for a more capable tool**.
 
-Here are some ideas to get you started:
+I work with **Python, Go, TypeScript and C#**. In **cybersecurity**, I’m interested in application security, penetration testing and how to keep personal data out of logs.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Start here
+
+**[GNSS Triangulation Engine](https://github.com/snopshot26/GNSS-Triangulation-Engine)** · Python, FastAPI, Next.js, Three.js  
+In two simulated satellite layouts, a smaller range residual came with a much larger position error. [Follow the first eight solver updates](https://github.com/snopshot26/GNSS-Triangulation-Engine/blob/main/docs/error-trace.svg) to see the difference.
+
+**[Routebench](https://github.com/snopshot26/routebench)** · Python, online learning  
+Four routing policies see the same 3,000 synthetic support requests. [Change the tool costs](https://github.com/snopshot26/routebench/blob/main/examples/support.json) and see when a specialist beats a single global ranking.
+
+### More projects
+
+| Project | What you can try |
+| --- | --- |
+| [Veilpipe](https://github.com/snopshot26/veilpipe) · Go | Stream JSON logs through a field allowlist and inspect exactly what survives. |
+| [Shiftwatch](https://github.com/snopshot26/shiftwatch) · Python | Catch a disappearing feature even when its category shares look stable. |
+| [DatsJingleBang](https://github.com/snopshot26/hakaton) · Python | Replay a game agent’s decision to score two obstacles and escape in two steps. |
